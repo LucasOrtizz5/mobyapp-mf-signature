@@ -42,4 +42,5 @@ testem.log
 Thumbs.db
 
 # Ignorar configuraciones sensibles
-/src/environments/
+/src/environments/*
+!/src/environments/environment.template.ts
